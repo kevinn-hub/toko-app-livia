@@ -42,15 +42,31 @@ if ($liviastoreBaseUrl !== FALSE && $liviastoreBaseUrl !== '')
 }
 elseif ( ! empty($_SERVER['HTTP_HOST']) && isset($_SERVER['SCRIPT_NAME']))
 {
-	$liviastoreHost = strtolower(preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST']));
+    $liviastoreHost = strtolower(preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST']));
 
-	if ( ! in_array($liviastoreHost, array('localhost', '127.0.0.1', '::1'), TRUE))
-	{
-		// Folder instalasi ('' bila di docroot, '/toko-online/' bila di subfolder)
-		$liviastoreFolder = str_replace(basename($_SERVER['SCRIPT_NAME']), '', $_SERVER['SCRIPT_NAME']);
+    $liviastoreFolder = str_replace(
+        basename($_SERVER['SCRIPT_NAME']),
+        '',
+        $_SERVER['SCRIPT_NAME']
+    );
 
-		$config['base_url'] = ($liviastoreHttps ? 'https' : 'http') . '://' . $_SERVER['HTTP_HOST'] . $liviastoreFolder;
-	}
+    $liviastoreProtocol = $liviastoreHttps ? 'https' : 'http';
+
+    if (
+        isset($_SERVER['HTTP_X_FORWARDED_HOST']) &&
+        $_SERVER['HTTP_X_FORWARDED_HOST'] !== ''
+    ) {
+        $liviastoreHost = $_SERVER['HTTP_X_FORWARDED_HOST'];
+    }
+
+    if (
+        isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+        strtolower($_SERVER['HTTP_X_FORWARDED_PROTO']) === 'https'
+    ) {
+        $liviastoreProtocol = 'https';
+    }
+
+    $config['base_url'] = $liviastoreProtocol . '://' . $liviastoreHost . $liviastoreFolder;
 }
 
 /*

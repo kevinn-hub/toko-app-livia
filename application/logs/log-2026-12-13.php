@@ -8104,3 +8104,2859 @@ INFO - 2026-12-13 14:36:24 --> Controller Class Initialized
 INFO - 2026-12-13 14:36:24 --> Model "Product_model" initialized
 INFO - 2026-12-13 14:36:24 --> Final output sent to browser
 DEBUG - 2026-12-13 14:36:24 --> Total execution time: 0.0615
+INFO - 2026-12-13 14:51:47 --> Config Class Initialized
+INFO - 2026-12-13 14:51:47 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:47 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:47 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:47 --> URI Class Initialized
+DEBUG - 2026-12-13 14:51:47 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:51:47 --> Router Class Initialized
+INFO - 2026-12-13 14:51:47 --> Output Class Initialized
+INFO - 2026-12-13 14:51:47 --> Security Class Initialized
+DEBUG - 2026-12-13 14:51:47 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:51:47 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:47 --> Input Class Initialized
+INFO - 2026-12-13 14:51:47 --> Language Class Initialized
+INFO - 2026-12-13 14:51:47 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:47 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:47 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:47 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:47 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:51:47 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:51:47 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:47 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:47 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:47 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:47 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:51:47 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:51:47 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:51:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:47 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:51:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:47 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:47 --> Total execution time: 0.0884
+INFO - 2026-12-13 14:51:51 --> Config Class Initialized
+INFO - 2026-12-13 14:51:51 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:51 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:51 --> URI Class Initialized
+INFO - 2026-12-13 14:51:51 --> Router Class Initialized
+INFO - 2026-12-13 14:51:51 --> Output Class Initialized
+INFO - 2026-12-13 14:51:51 --> Security Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:51:51 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:51 --> Input Class Initialized
+INFO - 2026-12-13 14:51:51 --> Language Class Initialized
+INFO - 2026-12-13 14:51:51 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:51 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:51 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:51 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:51:51 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:51 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:51 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:51 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:51:51 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:51 --> Total execution time: 0.0605
+INFO - 2026-12-13 14:51:51 --> Config Class Initialized
+INFO - 2026-12-13 14:51:51 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:51 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:51 --> URI Class Initialized
+INFO - 2026-12-13 14:51:51 --> Router Class Initialized
+INFO - 2026-12-13 14:51:51 --> Output Class Initialized
+INFO - 2026-12-13 14:51:51 --> Security Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:51:51 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:51 --> Input Class Initialized
+INFO - 2026-12-13 14:51:51 --> Language Class Initialized
+INFO - 2026-12-13 14:51:51 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:51 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:51 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:51 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:51:51 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:51 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:51 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:51 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:51 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 14:51:51 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:51 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:51 --> Total execution time: 0.0845
+INFO - 2026-12-13 14:51:51 --> Config Class Initialized
+INFO - 2026-12-13 14:51:51 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:51 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:51 --> URI Class Initialized
+INFO - 2026-12-13 14:51:51 --> Router Class Initialized
+INFO - 2026-12-13 14:51:51 --> Output Class Initialized
+INFO - 2026-12-13 14:51:51 --> Security Class Initialized
+INFO - 2026-12-13 14:51:51 --> Config Class Initialized
+INFO - 2026-12-13 14:51:51 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:51 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-12-13 14:51:51 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:51 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:51 --> Input Class Initialized
+INFO - 2026-12-13 14:51:51 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:51 --> Language Class Initialized
+INFO - 2026-12-13 14:51:51 --> URI Class Initialized
+INFO - 2026-12-13 14:51:51 --> Router Class Initialized
+INFO - 2026-12-13 14:51:51 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:51 --> Output Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:51 --> Security Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: app_helper
+DEBUG - 2026-12-13 14:51:51 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:51:51 --> Database Driver Class Initialized
+INFO - 2026-12-13 14:51:51 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:51 --> Input Class Initialized
+INFO - 2026-12-13 14:51:51 --> Language Class Initialized
+INFO - 2026-12-13 14:51:51 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:51 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:51 --> Helper loaded: form_helper
+DEBUG - 2026-12-13 14:51:51 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:51:51 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:51 --> Database Driver Class Initialized
+INFO - 2026-12-13 14:51:51 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:51 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:51 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:51 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:51 --> Model "Visitor_model" initialized
+DEBUG - 2026-12-13 14:51:51 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+ERROR - 2026-12-13 14:51:51 --> 404 Page Not Found: photo-1581467695675-7e3753e5ab26
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:51 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:51 --> Total execution time: 0.0736
+INFO - 2026-12-13 14:51:51 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:51 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:51 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:51 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:51 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 14:51:51 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 14:51:51 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:51 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:51 --> Total execution time: 0.0732
+INFO - 2026-12-13 14:51:52 --> Config Class Initialized
+INFO - 2026-12-13 14:51:52 --> Config Class Initialized
+INFO - 2026-12-13 14:51:52 --> Hooks Class Initialized
+INFO - 2026-12-13 14:51:52 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:51:52 --> UTF-8 Support Enabled
+DEBUG - 2026-12-13 14:51:52 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:51:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:51:52 --> URI Class Initialized
+INFO - 2026-12-13 14:51:52 --> URI Class Initialized
+INFO - 2026-12-13 14:51:52 --> Router Class Initialized
+INFO - 2026-12-13 14:51:52 --> Router Class Initialized
+INFO - 2026-12-13 14:51:52 --> Output Class Initialized
+INFO - 2026-12-13 14:51:52 --> Output Class Initialized
+INFO - 2026-12-13 14:51:52 --> Security Class Initialized
+INFO - 2026-12-13 14:51:52 --> Security Class Initialized
+DEBUG - 2026-12-13 14:51:52 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-12-13 14:51:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:51:52 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:52 --> CSRF cookie sent
+INFO - 2026-12-13 14:51:52 --> Input Class Initialized
+INFO - 2026-12-13 14:51:52 --> Input Class Initialized
+INFO - 2026-12-13 14:51:52 --> Language Class Initialized
+INFO - 2026-12-13 14:51:52 --> Language Class Initialized
+INFO - 2026-12-13 14:51:52 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:52 --> Loader Class Initialized
+INFO - 2026-12-13 14:51:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:51:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:51:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:51:52 --> Database Driver Class Initialized
+INFO - 2026-12-13 14:51:52 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:51:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2026-12-13 14:51:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:51:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:52 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:52 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:52 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 14:51:52 --> 404 Page Not Found: photo-1615529182904-14819c35db37
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:52 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:52 --> Total execution time: 0.0849
+INFO - 2026-12-13 14:51:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:51:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:51:52 --> Controller Class Initialized
+INFO - 2026-12-13 14:51:52 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:51:52 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 14:51:52 --> 404 Page Not Found: photo-1556908221-f685cdb3b0ea
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 14:51:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:51:52 --> Final output sent to browser
+DEBUG - 2026-12-13 14:51:52 --> Total execution time: 0.1076
+INFO - 2026-12-13 14:52:31 --> Config Class Initialized
+INFO - 2026-12-13 14:52:31 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:52:31 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:52:31 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:52:31 --> URI Class Initialized
+DEBUG - 2026-12-13 14:52:31 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:52:31 --> Router Class Initialized
+INFO - 2026-12-13 14:52:31 --> Output Class Initialized
+INFO - 2026-12-13 14:52:31 --> Security Class Initialized
+DEBUG - 2026-12-13 14:52:31 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:52:31 --> CSRF cookie sent
+INFO - 2026-12-13 14:52:31 --> Input Class Initialized
+INFO - 2026-12-13 14:52:31 --> Language Class Initialized
+INFO - 2026-12-13 14:52:31 --> Loader Class Initialized
+INFO - 2026-12-13 14:52:31 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:52:31 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:52:31 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:52:31 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:52:31 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:52:31 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:52:31 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:52:31 --> Controller Class Initialized
+INFO - 2026-12-13 14:52:31 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:52:31 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:52:31 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:52:31 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:52:31 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:52:31 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:52:31 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:52:31 --> Final output sent to browser
+DEBUG - 2026-12-13 14:52:31 --> Total execution time: 0.0870
+INFO - 2026-12-13 14:53:15 --> Config Class Initialized
+INFO - 2026-12-13 14:53:15 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:53:15 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:53:15 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:53:15 --> URI Class Initialized
+INFO - 2026-12-13 14:53:15 --> Router Class Initialized
+INFO - 2026-12-13 14:53:15 --> Output Class Initialized
+INFO - 2026-12-13 14:53:15 --> Security Class Initialized
+DEBUG - 2026-12-13 14:53:15 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:53:15 --> CSRF cookie sent
+INFO - 2026-12-13 14:53:15 --> Input Class Initialized
+INFO - 2026-12-13 14:53:15 --> Language Class Initialized
+INFO - 2026-12-13 14:53:15 --> Loader Class Initialized
+INFO - 2026-12-13 14:53:15 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:53:15 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:53:15 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:53:15 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:53:15 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:53:15 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:53:15 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:53:15 --> Controller Class Initialized
+INFO - 2026-12-13 14:53:16 --> Config Class Initialized
+INFO - 2026-12-13 14:53:16 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:53:16 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:53:16 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:53:16 --> URI Class Initialized
+INFO - 2026-12-13 14:53:16 --> Router Class Initialized
+INFO - 2026-12-13 14:53:16 --> Output Class Initialized
+INFO - 2026-12-13 14:53:16 --> Security Class Initialized
+DEBUG - 2026-12-13 14:53:16 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:53:16 --> CSRF cookie sent
+INFO - 2026-12-13 14:53:16 --> Input Class Initialized
+INFO - 2026-12-13 14:53:16 --> Language Class Initialized
+INFO - 2026-12-13 14:53:16 --> Loader Class Initialized
+INFO - 2026-12-13 14:53:16 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:53:16 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:53:16 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:53:16 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:53:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:53:16 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:53:16 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:53:16 --> Controller Class Initialized
+INFO - 2026-12-13 14:53:16 --> Model "Admin_model" initialized
+INFO - 2026-12-13 14:53:16 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:53:16 --> File loaded: C:\laragon\www\toko-online\application\views\admin/templates/head.php
+INFO - 2026-12-13 14:53:16 --> File loaded: C:\laragon\www\toko-online\application\views\admin/templates/flash.php
+INFO - 2026-12-13 14:53:16 --> File loaded: C:\laragon\www\toko-online\application\views\admin/login.php
+INFO - 2026-12-13 14:53:16 --> Final output sent to browser
+DEBUG - 2026-12-13 14:53:16 --> Total execution time: 0.0608
+INFO - 2026-12-13 14:56:52 --> Config Class Initialized
+INFO - 2026-12-13 14:56:52 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:56:52 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:56:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:56:52 --> URI Class Initialized
+DEBUG - 2026-12-13 14:56:52 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:56:52 --> Router Class Initialized
+INFO - 2026-12-13 14:56:52 --> Output Class Initialized
+INFO - 2026-12-13 14:56:52 --> Security Class Initialized
+DEBUG - 2026-12-13 14:56:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:56:52 --> CSRF cookie sent
+INFO - 2026-12-13 14:56:52 --> Input Class Initialized
+INFO - 2026-12-13 14:56:52 --> Language Class Initialized
+INFO - 2026-12-13 14:56:52 --> Loader Class Initialized
+INFO - 2026-12-13 14:56:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:56:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:56:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:56:52 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:56:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:56:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:56:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:56:52 --> Controller Class Initialized
+INFO - 2026-12-13 14:56:52 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:56:52 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:56:52 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:56:52 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:56:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:56:52 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:56:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:56:52 --> Final output sent to browser
+DEBUG - 2026-12-13 14:56:52 --> Total execution time: 0.1008
+INFO - 2026-12-13 14:56:59 --> Config Class Initialized
+INFO - 2026-12-13 14:56:59 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:56:59 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:56:59 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:56:59 --> URI Class Initialized
+DEBUG - 2026-12-13 14:56:59 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:56:59 --> Router Class Initialized
+INFO - 2026-12-13 14:56:59 --> Output Class Initialized
+INFO - 2026-12-13 14:56:59 --> Security Class Initialized
+DEBUG - 2026-12-13 14:56:59 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:56:59 --> CSRF cookie sent
+INFO - 2026-12-13 14:56:59 --> Input Class Initialized
+INFO - 2026-12-13 14:56:59 --> Language Class Initialized
+INFO - 2026-12-13 14:56:59 --> Loader Class Initialized
+INFO - 2026-12-13 14:56:59 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:56:59 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:56:59 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:56:59 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:56:59 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:56:59 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:56:59 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:56:59 --> Controller Class Initialized
+INFO - 2026-12-13 14:56:59 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:56:59 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:56:59 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:56:59 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:56:59 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:56:59 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:56:59 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:56:59 --> Final output sent to browser
+DEBUG - 2026-12-13 14:56:59 --> Total execution time: 0.0773
+INFO - 2026-12-13 14:57:06 --> Config Class Initialized
+INFO - 2026-12-13 14:57:06 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:57:06 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:57:06 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:57:06 --> URI Class Initialized
+DEBUG - 2026-12-13 14:57:06 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:57:06 --> Router Class Initialized
+INFO - 2026-12-13 14:57:06 --> Output Class Initialized
+INFO - 2026-12-13 14:57:06 --> Security Class Initialized
+DEBUG - 2026-12-13 14:57:06 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:57:06 --> CSRF cookie sent
+INFO - 2026-12-13 14:57:06 --> Input Class Initialized
+INFO - 2026-12-13 14:57:06 --> Language Class Initialized
+INFO - 2026-12-13 14:57:06 --> Loader Class Initialized
+INFO - 2026-12-13 14:57:06 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:57:06 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:57:06 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:57:06 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:57:06 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:57:06 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:57:06 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:57:06 --> Controller Class Initialized
+INFO - 2026-12-13 14:57:06 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:57:06 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:57:06 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:57:06 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:57:06 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:57:06 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:57:06 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:57:06 --> Final output sent to browser
+DEBUG - 2026-12-13 14:57:06 --> Total execution time: 0.0981
+INFO - 2026-12-13 14:58:13 --> Config Class Initialized
+INFO - 2026-12-13 14:58:13 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:58:13 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:58:13 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:58:13 --> URI Class Initialized
+INFO - 2026-12-13 14:58:13 --> Router Class Initialized
+INFO - 2026-12-13 14:58:13 --> Output Class Initialized
+INFO - 2026-12-13 14:58:13 --> Security Class Initialized
+DEBUG - 2026-12-13 14:58:13 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:58:13 --> CSRF cookie sent
+INFO - 2026-12-13 14:58:13 --> Input Class Initialized
+INFO - 2026-12-13 14:58:13 --> Language Class Initialized
+INFO - 2026-12-13 14:58:13 --> Loader Class Initialized
+INFO - 2026-12-13 14:58:13 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:58:13 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:58:13 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:58:13 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:58:13 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:58:13 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:58:13 --> Controller Class Initialized
+INFO - 2026-12-13 14:58:52 --> Config Class Initialized
+INFO - 2026-12-13 14:58:52 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:58:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:58:52 --> URI Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:58:52 --> Router Class Initialized
+INFO - 2026-12-13 14:58:52 --> Output Class Initialized
+INFO - 2026-12-13 14:58:52 --> Security Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:58:52 --> CSRF cookie sent
+INFO - 2026-12-13 14:58:52 --> Input Class Initialized
+INFO - 2026-12-13 14:58:52 --> Language Class Initialized
+INFO - 2026-12-13 14:58:52 --> Loader Class Initialized
+INFO - 2026-12-13 14:58:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:58:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:58:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:58:52 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:58:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:58:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:58:52 --> Controller Class Initialized
+INFO - 2026-12-13 14:58:52 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:58:52 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:58:52 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:58:52 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:58:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:58:52 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:58:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:58:52 --> Final output sent to browser
+DEBUG - 2026-12-13 14:58:52 --> Total execution time: 0.1003
+INFO - 2026-12-13 14:58:52 --> Config Class Initialized
+INFO - 2026-12-13 14:58:52 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:58:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:58:52 --> URI Class Initialized
+INFO - 2026-12-13 14:58:52 --> Router Class Initialized
+INFO - 2026-12-13 14:58:52 --> Output Class Initialized
+INFO - 2026-12-13 14:58:52 --> Security Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:58:52 --> CSRF cookie sent
+INFO - 2026-12-13 14:58:52 --> Input Class Initialized
+INFO - 2026-12-13 14:58:52 --> Language Class Initialized
+INFO - 2026-12-13 14:58:52 --> Loader Class Initialized
+INFO - 2026-12-13 14:58:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:58:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:58:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:58:52 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:58:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:58:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:58:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:58:52 --> Controller Class Initialized
+INFO - 2026-12-13 14:58:52 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:58:52 --> Final output sent to browser
+DEBUG - 2026-12-13 14:58:52 --> Total execution time: 0.0593
+INFO - 2026-12-13 14:58:57 --> Config Class Initialized
+INFO - 2026-12-13 14:58:57 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:58:57 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:58:57 --> URI Class Initialized
+INFO - 2026-12-13 14:58:57 --> Router Class Initialized
+INFO - 2026-12-13 14:58:57 --> Output Class Initialized
+INFO - 2026-12-13 14:58:57 --> Security Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:58:57 --> CSRF cookie sent
+INFO - 2026-12-13 14:58:57 --> Input Class Initialized
+INFO - 2026-12-13 14:58:57 --> Language Class Initialized
+INFO - 2026-12-13 14:58:57 --> Loader Class Initialized
+INFO - 2026-12-13 14:58:57 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:58:57 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:58:57 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:58:57 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:58:57 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:58:57 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:58:57 --> Controller Class Initialized
+INFO - 2026-12-13 14:58:57 --> Config Class Initialized
+INFO - 2026-12-13 14:58:57 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:58:57 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:58:57 --> URI Class Initialized
+INFO - 2026-12-13 14:58:57 --> Router Class Initialized
+INFO - 2026-12-13 14:58:57 --> Output Class Initialized
+INFO - 2026-12-13 14:58:57 --> Security Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:58:57 --> CSRF cookie sent
+INFO - 2026-12-13 14:58:57 --> Input Class Initialized
+INFO - 2026-12-13 14:58:57 --> Language Class Initialized
+INFO - 2026-12-13 14:58:57 --> Loader Class Initialized
+INFO - 2026-12-13 14:58:57 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:58:57 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:58:57 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:58:57 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:58:57 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:58:57 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:58:57 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:58:57 --> Controller Class Initialized
+INFO - 2026-12-13 14:58:57 --> Model "Admin_model" initialized
+INFO - 2026-12-13 14:58:57 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:58:57 --> File loaded: C:\laragon\www\toko-online\application\views\admin/templates/head.php
+INFO - 2026-12-13 14:58:57 --> File loaded: C:\laragon\www\toko-online\application\views\admin/templates/flash.php
+INFO - 2026-12-13 14:58:57 --> File loaded: C:\laragon\www\toko-online\application\views\admin/login.php
+INFO - 2026-12-13 14:58:57 --> Final output sent to browser
+DEBUG - 2026-12-13 14:58:57 --> Total execution time: 0.0450
+INFO - 2026-12-13 14:59:00 --> Config Class Initialized
+INFO - 2026-12-13 14:59:00 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:00 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:00 --> URI Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:59:00 --> Router Class Initialized
+INFO - 2026-12-13 14:59:00 --> Output Class Initialized
+INFO - 2026-12-13 14:59:00 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:00 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:00 --> Input Class Initialized
+INFO - 2026-12-13 14:59:00 --> Language Class Initialized
+INFO - 2026-12-13 14:59:00 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:00 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:00 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:00 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:00 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:00 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:00 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:00 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:00 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:59:00 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:59:00 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:00 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:59:00 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:59:00 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:59:00 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:59:00 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:00 --> Total execution time: 0.0872
+INFO - 2026-12-13 14:59:00 --> Config Class Initialized
+INFO - 2026-12-13 14:59:00 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:00 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:00 --> URI Class Initialized
+INFO - 2026-12-13 14:59:00 --> Router Class Initialized
+INFO - 2026-12-13 14:59:00 --> Output Class Initialized
+INFO - 2026-12-13 14:59:00 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:00 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:00 --> Input Class Initialized
+INFO - 2026-12-13 14:59:00 --> Language Class Initialized
+INFO - 2026-12-13 14:59:00 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:00 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:00 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:00 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:00 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:00 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:00 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:00 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:00 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:00 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:00 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:00 --> Total execution time: 0.0566
+INFO - 2026-12-13 14:59:30 --> Config Class Initialized
+INFO - 2026-12-13 14:59:30 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:30 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:30 --> URI Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:59:30 --> Router Class Initialized
+INFO - 2026-12-13 14:59:30 --> Output Class Initialized
+INFO - 2026-12-13 14:59:30 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:30 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:30 --> Input Class Initialized
+INFO - 2026-12-13 14:59:30 --> Language Class Initialized
+INFO - 2026-12-13 14:59:30 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:30 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:30 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:30 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:30 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:30 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:30 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:30 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:30 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:59:30 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:59:30 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:30 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:59:30 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:59:30 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:59:30 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:59:30 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:30 --> Total execution time: 0.0559
+INFO - 2026-12-13 14:59:30 --> Config Class Initialized
+INFO - 2026-12-13 14:59:30 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:30 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:30 --> URI Class Initialized
+INFO - 2026-12-13 14:59:30 --> Router Class Initialized
+INFO - 2026-12-13 14:59:30 --> Output Class Initialized
+INFO - 2026-12-13 14:59:30 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:30 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:30 --> Input Class Initialized
+INFO - 2026-12-13 14:59:30 --> Language Class Initialized
+INFO - 2026-12-13 14:59:30 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:30 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:30 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:30 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:30 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:30 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:30 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:30 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:30 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:30 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:30 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:30 --> Total execution time: 0.0603
+INFO - 2026-12-13 14:59:47 --> Config Class Initialized
+INFO - 2026-12-13 14:59:47 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:47 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:47 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:47 --> URI Class Initialized
+DEBUG - 2026-12-13 14:59:47 --> No URI present. Default controller set.
+INFO - 2026-12-13 14:59:47 --> Router Class Initialized
+INFO - 2026-12-13 14:59:47 --> Output Class Initialized
+INFO - 2026-12-13 14:59:47 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:47 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:47 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:47 --> Input Class Initialized
+INFO - 2026-12-13 14:59:47 --> Language Class Initialized
+INFO - 2026-12-13 14:59:47 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:47 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:47 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:47 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:47 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:47 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:47 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:47 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:47 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:47 --> Model "Store_model" initialized
+INFO - 2026-12-13 14:59:47 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 14:59:47 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:47 --> Model "Category_model" initialized
+INFO - 2026-12-13 14:59:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 14:59:47 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 14:59:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 14:59:47 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:47 --> Total execution time: 0.0806
+INFO - 2026-12-13 14:59:48 --> Config Class Initialized
+INFO - 2026-12-13 14:59:48 --> Hooks Class Initialized
+DEBUG - 2026-12-13 14:59:48 --> UTF-8 Support Enabled
+INFO - 2026-12-13 14:59:48 --> Utf8 Class Initialized
+INFO - 2026-12-13 14:59:48 --> URI Class Initialized
+INFO - 2026-12-13 14:59:48 --> Router Class Initialized
+INFO - 2026-12-13 14:59:48 --> Output Class Initialized
+INFO - 2026-12-13 14:59:48 --> Security Class Initialized
+DEBUG - 2026-12-13 14:59:48 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 14:59:48 --> CSRF cookie sent
+INFO - 2026-12-13 14:59:48 --> Input Class Initialized
+INFO - 2026-12-13 14:59:48 --> Language Class Initialized
+INFO - 2026-12-13 14:59:48 --> Loader Class Initialized
+INFO - 2026-12-13 14:59:48 --> Helper loaded: url_helper
+INFO - 2026-12-13 14:59:48 --> Helper loaded: form_helper
+INFO - 2026-12-13 14:59:48 --> Helper loaded: app_helper
+INFO - 2026-12-13 14:59:48 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 14:59:48 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 14:59:48 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 14:59:48 --> Form Validation Class Initialized
+INFO - 2026-12-13 14:59:48 --> Controller Class Initialized
+INFO - 2026-12-13 14:59:48 --> Model "Product_model" initialized
+INFO - 2026-12-13 14:59:48 --> Final output sent to browser
+DEBUG - 2026-12-13 14:59:48 --> Total execution time: 0.0424
+INFO - 2026-12-13 15:00:03 --> Config Class Initialized
+INFO - 2026-12-13 15:00:03 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:00:03 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:00:03 --> URI Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:00:03 --> Router Class Initialized
+INFO - 2026-12-13 15:00:03 --> Output Class Initialized
+INFO - 2026-12-13 15:00:03 --> Security Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:00:03 --> CSRF cookie sent
+INFO - 2026-12-13 15:00:03 --> Input Class Initialized
+INFO - 2026-12-13 15:00:03 --> Language Class Initialized
+INFO - 2026-12-13 15:00:03 --> Loader Class Initialized
+INFO - 2026-12-13 15:00:03 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:00:03 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:00:03 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:00:03 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:00:03 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:00:03 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:00:03 --> Controller Class Initialized
+INFO - 2026-12-13 15:00:03 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:00:03 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:00:03 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:00:03 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:00:03 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:00:03 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:00:03 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:00:03 --> Final output sent to browser
+DEBUG - 2026-12-13 15:00:03 --> Total execution time: 0.0868
+INFO - 2026-12-13 15:00:03 --> Config Class Initialized
+INFO - 2026-12-13 15:00:03 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:00:03 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:00:03 --> URI Class Initialized
+INFO - 2026-12-13 15:00:03 --> Router Class Initialized
+INFO - 2026-12-13 15:00:03 --> Output Class Initialized
+INFO - 2026-12-13 15:00:03 --> Security Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:00:03 --> CSRF cookie sent
+INFO - 2026-12-13 15:00:03 --> Input Class Initialized
+INFO - 2026-12-13 15:00:03 --> Language Class Initialized
+INFO - 2026-12-13 15:00:03 --> Loader Class Initialized
+INFO - 2026-12-13 15:00:03 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:00:03 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:00:03 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:00:03 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:00:03 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:00:03 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:00:03 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:00:03 --> Controller Class Initialized
+INFO - 2026-12-13 15:00:03 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:00:03 --> Final output sent to browser
+DEBUG - 2026-12-13 15:00:03 --> Total execution time: 0.0494
+INFO - 2026-12-13 15:00:34 --> Config Class Initialized
+INFO - 2026-12-13 15:00:34 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:00:34 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:00:34 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:00:34 --> URI Class Initialized
+DEBUG - 2026-12-13 15:00:34 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:00:34 --> Router Class Initialized
+INFO - 2026-12-13 15:00:34 --> Output Class Initialized
+INFO - 2026-12-13 15:00:34 --> Security Class Initialized
+DEBUG - 2026-12-13 15:00:34 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:00:34 --> CSRF cookie sent
+INFO - 2026-12-13 15:00:34 --> Input Class Initialized
+INFO - 2026-12-13 15:00:34 --> Language Class Initialized
+INFO - 2026-12-13 15:00:34 --> Loader Class Initialized
+INFO - 2026-12-13 15:00:34 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:00:34 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:00:34 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:00:34 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:00:34 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:00:34 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:00:34 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:00:34 --> Controller Class Initialized
+INFO - 2026-12-13 15:00:34 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:00:34 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:00:34 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:00:34 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:00:34 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:00:34 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:00:34 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:00:34 --> Final output sent to browser
+DEBUG - 2026-12-13 15:00:34 --> Total execution time: 0.1032
+INFO - 2026-12-13 15:01:12 --> Config Class Initialized
+INFO - 2026-12-13 15:01:12 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:12 --> URI Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:01:12 --> Router Class Initialized
+INFO - 2026-12-13 15:01:12 --> Output Class Initialized
+INFO - 2026-12-13 15:01:12 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:12 --> Input Class Initialized
+INFO - 2026-12-13 15:01:12 --> Language Class Initialized
+INFO - 2026-12-13 15:01:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:12 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:12 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:12 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:01:12 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:01:12 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:01:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:12 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:01:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:12 --> Total execution time: 0.0828
+INFO - 2026-12-13 15:01:12 --> Config Class Initialized
+INFO - 2026-12-13 15:01:12 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:12 --> URI Class Initialized
+INFO - 2026-12-13 15:01:12 --> Router Class Initialized
+INFO - 2026-12-13 15:01:12 --> Output Class Initialized
+INFO - 2026-12-13 15:01:12 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:12 --> Input Class Initialized
+INFO - 2026-12-13 15:01:12 --> Language Class Initialized
+INFO - 2026-12-13 15:01:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:12 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:12 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:01:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:12 --> Total execution time: 0.0503
+INFO - 2026-12-13 15:01:33 --> Config Class Initialized
+INFO - 2026-12-13 15:01:33 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:33 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:33 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:33 --> URI Class Initialized
+DEBUG - 2026-12-13 15:01:33 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:01:33 --> Router Class Initialized
+INFO - 2026-12-13 15:01:33 --> Output Class Initialized
+INFO - 2026-12-13 15:01:33 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:33 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:33 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:33 --> Input Class Initialized
+INFO - 2026-12-13 15:01:33 --> Language Class Initialized
+INFO - 2026-12-13 15:01:33 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:33 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:33 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:33 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:33 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:33 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:33 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:33 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:33 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:33 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:01:33 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:01:33 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:01:33 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:33 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:01:33 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:33 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:33 --> Total execution time: 0.0660
+INFO - 2026-12-13 15:01:35 --> Config Class Initialized
+INFO - 2026-12-13 15:01:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:35 --> URI Class Initialized
+INFO - 2026-12-13 15:01:35 --> Router Class Initialized
+INFO - 2026-12-13 15:01:35 --> Output Class Initialized
+INFO - 2026-12-13 15:01:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:35 --> Input Class Initialized
+INFO - 2026-12-13 15:01:35 --> Language Class Initialized
+INFO - 2026-12-13 15:01:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:35 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:01:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:35 --> Total execution time: 0.0199
+INFO - 2026-12-13 15:01:35 --> Config Class Initialized
+INFO - 2026-12-13 15:01:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:35 --> URI Class Initialized
+INFO - 2026-12-13 15:01:35 --> Router Class Initialized
+INFO - 2026-12-13 15:01:35 --> Output Class Initialized
+INFO - 2026-12-13 15:01:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:35 --> Input Class Initialized
+INFO - 2026-12-13 15:01:35 --> Language Class Initialized
+INFO - 2026-12-13 15:01:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:35 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:35 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:01:35 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:35 --> Config Class Initialized
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:01:35 --> Hooks Class Initialized
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+DEBUG - 2026-12-13 15:01:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:35 --> Final output sent to browser
+INFO - 2026-12-13 15:01:35 --> Utf8 Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Total execution time: 0.0230
+INFO - 2026-12-13 15:01:35 --> URI Class Initialized
+INFO - 2026-12-13 15:01:35 --> Router Class Initialized
+INFO - 2026-12-13 15:01:35 --> Output Class Initialized
+INFO - 2026-12-13 15:01:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:35 --> Input Class Initialized
+INFO - 2026-12-13 15:01:35 --> Language Class Initialized
+INFO - 2026-12-13 15:01:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:35 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:35 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:01:35 --> 404 Page Not Found: photo-1581467695675-7e3753e5ab26
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:35 --> Total execution time: 0.0418
+INFO - 2026-12-13 15:01:35 --> Config Class Initialized
+INFO - 2026-12-13 15:01:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:35 --> URI Class Initialized
+INFO - 2026-12-13 15:01:35 --> Router Class Initialized
+INFO - 2026-12-13 15:01:35 --> Output Class Initialized
+INFO - 2026-12-13 15:01:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:35 --> Input Class Initialized
+INFO - 2026-12-13 15:01:35 --> Language Class Initialized
+INFO - 2026-12-13 15:01:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:35 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:35 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:01:35 --> 404 Page Not Found: photo-1615529182904-14819c35db37
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:35 --> Total execution time: 0.0148
+INFO - 2026-12-13 15:01:35 --> Config Class Initialized
+INFO - 2026-12-13 15:01:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:35 --> URI Class Initialized
+INFO - 2026-12-13 15:01:35 --> Router Class Initialized
+INFO - 2026-12-13 15:01:35 --> Output Class Initialized
+INFO - 2026-12-13 15:01:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:35 --> Input Class Initialized
+INFO - 2026-12-13 15:01:35 --> Language Class Initialized
+INFO - 2026-12-13 15:01:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:35 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:35 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:01:35 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:01:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:35 --> Total execution time: 0.0303
+INFO - 2026-12-13 15:01:52 --> Config Class Initialized
+INFO - 2026-12-13 15:01:52 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:01:52 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:01:52 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:01:52 --> URI Class Initialized
+INFO - 2026-12-13 15:01:52 --> Router Class Initialized
+INFO - 2026-12-13 15:01:52 --> Output Class Initialized
+INFO - 2026-12-13 15:01:52 --> Security Class Initialized
+DEBUG - 2026-12-13 15:01:52 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:01:52 --> CSRF cookie sent
+INFO - 2026-12-13 15:01:52 --> Input Class Initialized
+INFO - 2026-12-13 15:01:52 --> Language Class Initialized
+INFO - 2026-12-13 15:01:52 --> Loader Class Initialized
+INFO - 2026-12-13 15:01:52 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:01:52 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:01:52 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:01:52 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:01:52 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:01:52 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:01:52 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:01:52 --> Controller Class Initialized
+INFO - 2026-12-13 15:01:52 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:01:52 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:01:52 --> Model "Product_model" initialized
+ERROR - 2026-12-13 15:01:52 --> 404 Page Not Found: produk/muffin-chair
+INFO - 2026-12-13 15:01:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:01:52 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:01:52 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:01:52 --> Final output sent to browser
+DEBUG - 2026-12-13 15:01:52 --> Total execution time: 0.0686
+INFO - 2026-12-13 15:02:27 --> Config Class Initialized
+INFO - 2026-12-13 15:02:27 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:27 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:27 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:27 --> URI Class Initialized
+DEBUG - 2026-12-13 15:02:27 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:02:27 --> Router Class Initialized
+INFO - 2026-12-13 15:02:27 --> Output Class Initialized
+INFO - 2026-12-13 15:02:27 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:27 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:27 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:27 --> Input Class Initialized
+INFO - 2026-12-13 15:02:27 --> Language Class Initialized
+INFO - 2026-12-13 15:02:27 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:27 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:27 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:27 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:27 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:27 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:27 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:27 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:27 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:27 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:27 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:02:27 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:02:27 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:02:27 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:27 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:02:27 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:27 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:27 --> Total execution time: 0.1114
+INFO - 2026-12-13 15:02:28 --> Config Class Initialized
+INFO - 2026-12-13 15:02:28 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:28 --> URI Class Initialized
+INFO - 2026-12-13 15:02:28 --> Router Class Initialized
+INFO - 2026-12-13 15:02:28 --> Output Class Initialized
+INFO - 2026-12-13 15:02:28 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:28 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:28 --> Input Class Initialized
+INFO - 2026-12-13 15:02:28 --> Language Class Initialized
+INFO - 2026-12-13 15:02:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:28 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:28 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:28 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:02:28 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:28 --> Total execution time: 0.0568
+INFO - 2026-12-13 15:02:28 --> Config Class Initialized
+INFO - 2026-12-13 15:02:28 --> Config Class Initialized
+INFO - 2026-12-13 15:02:28 --> Hooks Class Initialized
+INFO - 2026-12-13 15:02:28 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> UTF-8 Support Enabled
+DEBUG - 2026-12-13 15:02:28 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:28 --> URI Class Initialized
+INFO - 2026-12-13 15:02:28 --> URI Class Initialized
+INFO - 2026-12-13 15:02:28 --> Router Class Initialized
+INFO - 2026-12-13 15:02:28 --> Router Class Initialized
+INFO - 2026-12-13 15:02:28 --> Output Class Initialized
+INFO - 2026-12-13 15:02:28 --> Output Class Initialized
+INFO - 2026-12-13 15:02:28 --> Security Class Initialized
+INFO - 2026-12-13 15:02:28 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:28 --> CSRF cookie sent
+DEBUG - 2026-12-13 15:02:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:28 --> Input Class Initialized
+INFO - 2026-12-13 15:02:28 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:28 --> Input Class Initialized
+INFO - 2026-12-13 15:02:28 --> Language Class Initialized
+INFO - 2026-12-13 15:02:28 --> Language Class Initialized
+INFO - 2026-12-13 15:02:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:28 --> Database Driver Class Initialized
+INFO - 2026-12-13 15:02:28 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:28 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:28 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:28 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:02:28 --> 404 Page Not Found: photo-1556908221-f685cdb3b0ea
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:28 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:28 --> Total execution time: 0.0473
+DEBUG - 2026-12-13 15:02:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:28 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:28 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:28 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:02:28 --> 404 Page Not Found: photo-1615529182904-14819c35db37
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:28 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:28 --> Total execution time: 0.0736
+INFO - 2026-12-13 15:02:28 --> Config Class Initialized
+INFO - 2026-12-13 15:02:28 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:28 --> URI Class Initialized
+INFO - 2026-12-13 15:02:28 --> Router Class Initialized
+INFO - 2026-12-13 15:02:28 --> Output Class Initialized
+INFO - 2026-12-13 15:02:28 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:28 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:28 --> Input Class Initialized
+INFO - 2026-12-13 15:02:28 --> Language Class Initialized
+INFO - 2026-12-13 15:02:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:28 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:28 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:28 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:28 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:02:28 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:02:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:28 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:28 --> Total execution time: 0.0679
+INFO - 2026-12-13 15:02:28 --> Config Class Initialized
+INFO - 2026-12-13 15:02:28 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:28 --> URI Class Initialized
+INFO - 2026-12-13 15:02:28 --> Router Class Initialized
+INFO - 2026-12-13 15:02:28 --> Output Class Initialized
+INFO - 2026-12-13 15:02:28 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:28 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:28 --> Input Class Initialized
+INFO - 2026-12-13 15:02:28 --> Language Class Initialized
+INFO - 2026-12-13 15:02:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:28 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:29 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:29 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:29 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:02:29 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:29 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:29 --> Total execution time: 0.0680
+INFO - 2026-12-13 15:02:29 --> Config Class Initialized
+INFO - 2026-12-13 15:02:29 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:29 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:29 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:29 --> URI Class Initialized
+INFO - 2026-12-13 15:02:29 --> Router Class Initialized
+INFO - 2026-12-13 15:02:29 --> Output Class Initialized
+INFO - 2026-12-13 15:02:29 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:29 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:29 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:29 --> Input Class Initialized
+INFO - 2026-12-13 15:02:29 --> Language Class Initialized
+INFO - 2026-12-13 15:02:29 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:29 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:29 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:29 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:29 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:29 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:29 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:29 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:29 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:29 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:29 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:02:29 --> 404 Page Not Found: photo-1581467695675-7e3753e5ab26
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:02:29 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:29 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:29 --> Total execution time: 0.0771
+INFO - 2026-12-13 15:02:56 --> Config Class Initialized
+INFO - 2026-12-13 15:02:56 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:02:56 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:02:56 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:02:56 --> URI Class Initialized
+DEBUG - 2026-12-13 15:02:56 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:02:56 --> Router Class Initialized
+INFO - 2026-12-13 15:02:56 --> Output Class Initialized
+INFO - 2026-12-13 15:02:56 --> Security Class Initialized
+DEBUG - 2026-12-13 15:02:56 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:02:56 --> CSRF cookie sent
+INFO - 2026-12-13 15:02:56 --> Input Class Initialized
+INFO - 2026-12-13 15:02:56 --> Language Class Initialized
+INFO - 2026-12-13 15:02:56 --> Loader Class Initialized
+INFO - 2026-12-13 15:02:56 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:02:56 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:02:56 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:02:56 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:02:56 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:02:56 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:02:56 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:02:56 --> Controller Class Initialized
+INFO - 2026-12-13 15:02:56 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:02:56 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:02:56 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:02:56 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:02:56 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:02:56 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:02:56 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:02:56 --> Final output sent to browser
+DEBUG - 2026-12-13 15:02:56 --> Total execution time: 0.0924
+INFO - 2026-12-13 15:04:06 --> Config Class Initialized
+INFO - 2026-12-13 15:04:06 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:04:06 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:04:06 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:04:06 --> URI Class Initialized
+DEBUG - 2026-12-13 15:04:06 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:04:06 --> Router Class Initialized
+INFO - 2026-12-13 15:04:06 --> Output Class Initialized
+INFO - 2026-12-13 15:04:06 --> Security Class Initialized
+DEBUG - 2026-12-13 15:04:06 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:04:06 --> CSRF cookie sent
+INFO - 2026-12-13 15:04:06 --> Input Class Initialized
+INFO - 2026-12-13 15:04:06 --> Language Class Initialized
+INFO - 2026-12-13 15:04:06 --> Loader Class Initialized
+INFO - 2026-12-13 15:04:06 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:04:06 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:04:06 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:04:06 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:04:06 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:04:06 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:04:06 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:04:06 --> Controller Class Initialized
+INFO - 2026-12-13 15:04:06 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:04:06 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:04:06 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:04:06 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:04:06 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:04:06 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:04:06 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:04:06 --> Final output sent to browser
+DEBUG - 2026-12-13 15:04:06 --> Total execution time: 0.0943
+INFO - 2026-12-13 15:04:20 --> Config Class Initialized
+INFO - 2026-12-13 15:04:20 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:04:20 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:04:20 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:04:20 --> URI Class Initialized
+DEBUG - 2026-12-13 15:04:20 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:04:20 --> Router Class Initialized
+INFO - 2026-12-13 15:04:20 --> Output Class Initialized
+INFO - 2026-12-13 15:04:20 --> Security Class Initialized
+DEBUG - 2026-12-13 15:04:20 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:04:20 --> CSRF cookie sent
+INFO - 2026-12-13 15:04:20 --> Input Class Initialized
+INFO - 2026-12-13 15:04:20 --> Language Class Initialized
+INFO - 2026-12-13 15:04:20 --> Loader Class Initialized
+INFO - 2026-12-13 15:04:20 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:04:20 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:04:20 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:04:20 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:04:20 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:04:20 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:04:20 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:04:20 --> Controller Class Initialized
+INFO - 2026-12-13 15:04:20 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:04:20 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:04:20 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:04:20 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:04:20 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:04:20 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:04:20 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:04:20 --> Final output sent to browser
+DEBUG - 2026-12-13 15:04:20 --> Total execution time: 0.0899
+INFO - 2026-12-13 15:04:31 --> Config Class Initialized
+INFO - 2026-12-13 15:04:31 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:04:31 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:04:31 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:04:31 --> URI Class Initialized
+DEBUG - 2026-12-13 15:04:31 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:04:31 --> Router Class Initialized
+INFO - 2026-12-13 15:04:31 --> Output Class Initialized
+INFO - 2026-12-13 15:04:31 --> Security Class Initialized
+DEBUG - 2026-12-13 15:04:31 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:04:31 --> CSRF cookie sent
+INFO - 2026-12-13 15:04:31 --> Input Class Initialized
+INFO - 2026-12-13 15:04:31 --> Language Class Initialized
+INFO - 2026-12-13 15:04:31 --> Loader Class Initialized
+INFO - 2026-12-13 15:04:31 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:04:31 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:04:31 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:04:31 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:04:31 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:04:31 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:04:31 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:04:31 --> Controller Class Initialized
+INFO - 2026-12-13 15:04:31 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:04:31 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:04:31 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:04:31 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:04:31 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:04:31 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:04:31 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:04:31 --> Final output sent to browser
+DEBUG - 2026-12-13 15:04:31 --> Total execution time: 0.0874
+INFO - 2026-12-13 15:05:16 --> Config Class Initialized
+INFO - 2026-12-13 15:05:16 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:05:16 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:05:16 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:05:16 --> URI Class Initialized
+DEBUG - 2026-12-13 15:05:16 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:05:16 --> Router Class Initialized
+INFO - 2026-12-13 15:05:16 --> Output Class Initialized
+INFO - 2026-12-13 15:05:16 --> Security Class Initialized
+DEBUG - 2026-12-13 15:05:16 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:05:16 --> CSRF cookie sent
+INFO - 2026-12-13 15:05:16 --> Input Class Initialized
+INFO - 2026-12-13 15:05:16 --> Language Class Initialized
+INFO - 2026-12-13 15:05:16 --> Loader Class Initialized
+INFO - 2026-12-13 15:05:16 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:05:16 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:05:16 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:05:16 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:05:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:05:16 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:05:16 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:05:16 --> Controller Class Initialized
+INFO - 2026-12-13 15:05:16 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:05:16 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:05:16 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:05:16 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:05:16 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:05:16 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:05:16 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:05:16 --> Final output sent to browser
+DEBUG - 2026-12-13 15:05:16 --> Total execution time: 0.0574
+INFO - 2026-12-13 15:05:19 --> Config Class Initialized
+INFO - 2026-12-13 15:05:19 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:05:19 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:05:19 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:05:19 --> URI Class Initialized
+DEBUG - 2026-12-13 15:05:19 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:05:19 --> Router Class Initialized
+INFO - 2026-12-13 15:05:19 --> Output Class Initialized
+INFO - 2026-12-13 15:05:19 --> Security Class Initialized
+DEBUG - 2026-12-13 15:05:19 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:05:19 --> CSRF cookie sent
+INFO - 2026-12-13 15:05:19 --> Input Class Initialized
+INFO - 2026-12-13 15:05:19 --> Language Class Initialized
+INFO - 2026-12-13 15:05:19 --> Loader Class Initialized
+INFO - 2026-12-13 15:05:19 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:05:19 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:05:19 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:05:19 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:05:19 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:05:19 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:05:19 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:05:19 --> Controller Class Initialized
+INFO - 2026-12-13 15:05:19 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:05:19 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:05:19 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:05:19 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:05:19 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:05:19 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:05:19 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:05:19 --> Final output sent to browser
+DEBUG - 2026-12-13 15:05:19 --> Total execution time: 0.0559
+INFO - 2026-12-13 15:05:29 --> Config Class Initialized
+INFO - 2026-12-13 15:05:29 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:05:29 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:05:29 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:05:29 --> URI Class Initialized
+DEBUG - 2026-12-13 15:05:29 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:05:29 --> Router Class Initialized
+INFO - 2026-12-13 15:05:29 --> Output Class Initialized
+INFO - 2026-12-13 15:05:29 --> Security Class Initialized
+DEBUG - 2026-12-13 15:05:29 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:05:29 --> CSRF cookie sent
+INFO - 2026-12-13 15:05:29 --> Input Class Initialized
+INFO - 2026-12-13 15:05:30 --> Language Class Initialized
+INFO - 2026-12-13 15:05:30 --> Loader Class Initialized
+INFO - 2026-12-13 15:05:30 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:05:30 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:05:30 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:05:30 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:05:30 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:05:30 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:05:30 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:05:30 --> Controller Class Initialized
+INFO - 2026-12-13 15:05:30 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:05:30 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:05:30 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:05:30 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:05:30 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:05:30 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:05:30 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:05:30 --> Final output sent to browser
+DEBUG - 2026-12-13 15:05:30 --> Total execution time: 0.0745
+INFO - 2026-12-13 15:15:10 --> Config Class Initialized
+INFO - 2026-12-13 15:15:10 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:10 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:10 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:10 --> URI Class Initialized
+DEBUG - 2026-12-13 15:15:10 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:15:10 --> Router Class Initialized
+INFO - 2026-12-13 15:15:10 --> Output Class Initialized
+INFO - 2026-12-13 15:15:10 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:10 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:10 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:10 --> Input Class Initialized
+INFO - 2026-12-13 15:15:10 --> Language Class Initialized
+INFO - 2026-12-13 15:15:10 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:10 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:10 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:10 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:10 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:10 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:10 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:10 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:10 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:10 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:15:10 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:10 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:15:10 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:10 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:15:10 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:10 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:10 --> Total execution time: 0.0979
+INFO - 2026-12-13 15:15:11 --> Config Class Initialized
+INFO - 2026-12-13 15:15:11 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:11 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:11 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:11 --> URI Class Initialized
+INFO - 2026-12-13 15:15:11 --> Router Class Initialized
+INFO - 2026-12-13 15:15:11 --> Output Class Initialized
+INFO - 2026-12-13 15:15:11 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:11 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:11 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:11 --> Input Class Initialized
+INFO - 2026-12-13 15:15:11 --> Language Class Initialized
+INFO - 2026-12-13 15:15:11 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:11 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:11 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:11 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:11 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:11 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:11 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:11 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:11 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:11 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:11 --> Total execution time: 0.0392
+INFO - 2026-12-13 15:15:12 --> Config Class Initialized
+INFO - 2026-12-13 15:15:12 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:12 --> URI Class Initialized
+INFO - 2026-12-13 15:15:12 --> Router Class Initialized
+INFO - 2026-12-13 15:15:12 --> Output Class Initialized
+INFO - 2026-12-13 15:15:12 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:12 --> Input Class Initialized
+INFO - 2026-12-13 15:15:12 --> Language Class Initialized
+INFO - 2026-12-13 15:15:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:12 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:12 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:12 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:12 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:12 --> Total execution time: 0.0694
+INFO - 2026-12-13 15:15:12 --> Config Class Initialized
+INFO - 2026-12-13 15:15:12 --> Config Class Initialized
+INFO - 2026-12-13 15:15:12 --> Hooks Class Initialized
+INFO - 2026-12-13 15:15:12 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> UTF-8 Support Enabled
+DEBUG - 2026-12-13 15:15:12 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:12 --> URI Class Initialized
+INFO - 2026-12-13 15:15:12 --> URI Class Initialized
+INFO - 2026-12-13 15:15:12 --> Router Class Initialized
+INFO - 2026-12-13 15:15:12 --> Router Class Initialized
+INFO - 2026-12-13 15:15:12 --> Output Class Initialized
+INFO - 2026-12-13 15:15:12 --> Output Class Initialized
+INFO - 2026-12-13 15:15:12 --> Security Class Initialized
+INFO - 2026-12-13 15:15:12 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2026-12-13 15:15:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:12 --> Input Class Initialized
+INFO - 2026-12-13 15:15:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:12 --> Input Class Initialized
+INFO - 2026-12-13 15:15:12 --> Language Class Initialized
+INFO - 2026-12-13 15:15:12 --> Language Class Initialized
+INFO - 2026-12-13 15:15:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:12 --> Database Driver Class Initialized
+INFO - 2026-12-13 15:15:12 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2026-12-13 15:15:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:12 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:12 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:12 --> 404 Page Not Found: photo-1581467695675-7e3753e5ab26
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:12 --> Total execution time: 0.0515
+INFO - 2026-12-13 15:15:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:12 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:12 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:12 --> 404 Page Not Found: photo-1615529182904-14819c35db37
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:12 --> Total execution time: 0.0674
+INFO - 2026-12-13 15:15:12 --> Config Class Initialized
+INFO - 2026-12-13 15:15:12 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:12 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:12 --> URI Class Initialized
+INFO - 2026-12-13 15:15:12 --> Router Class Initialized
+INFO - 2026-12-13 15:15:12 --> Output Class Initialized
+INFO - 2026-12-13 15:15:12 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:12 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:12 --> Input Class Initialized
+INFO - 2026-12-13 15:15:12 --> Language Class Initialized
+INFO - 2026-12-13 15:15:12 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:12 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:12 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:12 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:12 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:12 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:12 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:12 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:12 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:12 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:12 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:12 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:12 --> Total execution time: 0.0695
+INFO - 2026-12-13 15:15:13 --> Config Class Initialized
+INFO - 2026-12-13 15:15:13 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:13 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:13 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:13 --> URI Class Initialized
+INFO - 2026-12-13 15:15:13 --> Router Class Initialized
+INFO - 2026-12-13 15:15:13 --> Output Class Initialized
+INFO - 2026-12-13 15:15:13 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:13 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:13 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:13 --> Input Class Initialized
+INFO - 2026-12-13 15:15:13 --> Language Class Initialized
+INFO - 2026-12-13 15:15:13 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:13 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:13 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:13 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:13 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:13 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:13 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:13 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:13 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:13 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:13 --> 404 Page Not Found: photo-1556908221-f685cdb3b0ea
+INFO - 2026-12-13 15:15:13 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:13 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:13 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:13 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:13 --> Total execution time: 0.0823
+INFO - 2026-12-13 15:15:17 --> Config Class Initialized
+INFO - 2026-12-13 15:15:17 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:17 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:17 --> URI Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:15:17 --> Router Class Initialized
+INFO - 2026-12-13 15:15:17 --> Output Class Initialized
+INFO - 2026-12-13 15:15:17 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:17 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:17 --> Input Class Initialized
+INFO - 2026-12-13 15:15:17 --> Language Class Initialized
+INFO - 2026-12-13 15:15:17 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:17 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:17 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:17 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:17 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:17 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:17 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:17 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:17 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:17 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:15:17 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:17 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:15:17 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:17 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:15:17 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:17 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:17 --> Total execution time: 0.1065
+INFO - 2026-12-13 15:15:17 --> Config Class Initialized
+INFO - 2026-12-13 15:15:17 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:17 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:17 --> URI Class Initialized
+INFO - 2026-12-13 15:15:17 --> Router Class Initialized
+INFO - 2026-12-13 15:15:17 --> Output Class Initialized
+INFO - 2026-12-13 15:15:17 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:17 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:17 --> Input Class Initialized
+INFO - 2026-12-13 15:15:17 --> Language Class Initialized
+INFO - 2026-12-13 15:15:17 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:17 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:17 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:17 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:17 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:17 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:17 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:17 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:17 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:17 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:17 --> Total execution time: 0.0594
+INFO - 2026-12-13 15:15:18 --> Config Class Initialized
+INFO - 2026-12-13 15:15:18 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:18 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:18 --> URI Class Initialized
+INFO - 2026-12-13 15:15:18 --> Router Class Initialized
+INFO - 2026-12-13 15:15:18 --> Output Class Initialized
+INFO - 2026-12-13 15:15:18 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:18 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:18 --> Input Class Initialized
+INFO - 2026-12-13 15:15:18 --> Language Class Initialized
+INFO - 2026-12-13 15:15:18 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:18 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:18 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:18 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:18 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:18 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:18 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:18 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:18 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:18 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:18 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:18 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:18 --> Total execution time: 0.0932
+INFO - 2026-12-13 15:15:18 --> Config Class Initialized
+INFO - 2026-12-13 15:15:18 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:18 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:18 --> URI Class Initialized
+INFO - 2026-12-13 15:15:18 --> Router Class Initialized
+INFO - 2026-12-13 15:15:18 --> Output Class Initialized
+INFO - 2026-12-13 15:15:18 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:18 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:18 --> Input Class Initialized
+INFO - 2026-12-13 15:15:18 --> Language Class Initialized
+INFO - 2026-12-13 15:15:18 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:18 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:18 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:18 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:18 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:18 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:18 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:18 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:18 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:18 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:18 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:18 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:18 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:18 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:18 --> Total execution time: 0.0648
+INFO - 2026-12-13 15:15:39 --> Config Class Initialized
+INFO - 2026-12-13 15:15:39 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:39 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:39 --> URI Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:15:39 --> Router Class Initialized
+INFO - 2026-12-13 15:15:39 --> Output Class Initialized
+INFO - 2026-12-13 15:15:39 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:39 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:39 --> Input Class Initialized
+INFO - 2026-12-13 15:15:39 --> Language Class Initialized
+INFO - 2026-12-13 15:15:39 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:39 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:39 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:39 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:39 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:39 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:39 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:39 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:39 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:39 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:15:39 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:39 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:15:39 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:39 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:15:39 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:39 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:39 --> Total execution time: 0.0717
+INFO - 2026-12-13 15:15:39 --> Config Class Initialized
+INFO - 2026-12-13 15:15:39 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:39 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:39 --> URI Class Initialized
+INFO - 2026-12-13 15:15:39 --> Router Class Initialized
+INFO - 2026-12-13 15:15:39 --> Output Class Initialized
+INFO - 2026-12-13 15:15:39 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:39 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:39 --> Input Class Initialized
+INFO - 2026-12-13 15:15:39 --> Language Class Initialized
+INFO - 2026-12-13 15:15:39 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:39 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:39 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:39 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:39 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:39 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:39 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:39 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:39 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:15:39 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:39 --> Total execution time: 0.0703
+INFO - 2026-12-13 15:15:39 --> Config Class Initialized
+INFO - 2026-12-13 15:15:39 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:39 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:39 --> URI Class Initialized
+INFO - 2026-12-13 15:15:39 --> Router Class Initialized
+INFO - 2026-12-13 15:15:39 --> Output Class Initialized
+INFO - 2026-12-13 15:15:39 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:39 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:39 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:39 --> Input Class Initialized
+INFO - 2026-12-13 15:15:39 --> Language Class Initialized
+INFO - 2026-12-13 15:15:39 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:40 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:40 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:40 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:40 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:15:40 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:40 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:40 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:40 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:40 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:40 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:40 --> 404 Page Not Found: photo-1581467695675-7e3753e5ab26
+INFO - 2026-12-13 15:15:40 --> Config Class Initialized
+INFO - 2026-12-13 15:15:40 --> Hooks Class Initialized
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+DEBUG - 2026-12-13 15:15:40 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:40 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:40 --> URI Class Initialized
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:40 --> Final output sent to browser
+INFO - 2026-12-13 15:15:40 --> Router Class Initialized
+DEBUG - 2026-12-13 15:15:40 --> Total execution time: 0.0912
+INFO - 2026-12-13 15:15:40 --> Output Class Initialized
+INFO - 2026-12-13 15:15:40 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:40 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:40 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:40 --> Input Class Initialized
+INFO - 2026-12-13 15:15:40 --> Language Class Initialized
+INFO - 2026-12-13 15:15:40 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:40 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:40 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:40 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:40 --> Config Class Initialized
+INFO - 2026-12-13 15:15:40 --> Database Driver Class Initialized
+INFO - 2026-12-13 15:15:40 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:40 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:40 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:40 --> URI Class Initialized
+INFO - 2026-12-13 15:15:40 --> Router Class Initialized
+INFO - 2026-12-13 15:15:40 --> Output Class Initialized
+INFO - 2026-12-13 15:15:40 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:40 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:40 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:40 --> Input Class Initialized
+INFO - 2026-12-13 15:15:40 --> Language Class Initialized
+INFO - 2026-12-13 15:15:40 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:40 --> Helper loaded: url_helper
+DEBUG - 2026-12-13 15:15:40 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:40 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:40 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:40 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:40 --> Database Driver Class Initialized
+INFO - 2026-12-13 15:15:40 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:40 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:40 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:40 --> Model "Visitor_model" initialized
+DEBUG - 2026-12-13 15:15:40 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+ERROR - 2026-12-13 15:15:40 --> 404 Page Not Found: photo-1615971677499-5467cbab01c0
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:40 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:40 --> Total execution time: 0.0654
+INFO - 2026-12-13 15:15:40 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:40 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:40 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:40 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:40 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:40 --> 404 Page Not Found: photo-1556908221-f685cdb3b0ea
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:40 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:40 --> Total execution time: 0.0570
+INFO - 2026-12-13 15:15:41 --> Config Class Initialized
+INFO - 2026-12-13 15:15:41 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:15:41 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:41 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:41 --> URI Class Initialized
+INFO - 2026-12-13 15:15:41 --> Router Class Initialized
+INFO - 2026-12-13 15:15:41 --> Output Class Initialized
+INFO - 2026-12-13 15:15:41 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:41 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:41 --> CSRF cookie sent
+INFO - 2026-12-13 15:15:41 --> Input Class Initialized
+INFO - 2026-12-13 15:15:41 --> Language Class Initialized
+INFO - 2026-12-13 15:15:41 --> Config Class Initialized
+INFO - 2026-12-13 15:15:41 --> Hooks Class Initialized
+INFO - 2026-12-13 15:15:41 --> Loader Class Initialized
+DEBUG - 2026-12-13 15:15:41 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:15:41 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:41 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:15:41 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:41 --> URI Class Initialized
+INFO - 2026-12-13 15:15:41 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:41 --> Router Class Initialized
+INFO - 2026-12-13 15:15:41 --> Database Driver Class Initialized
+INFO - 2026-12-13 15:15:41 --> Output Class Initialized
+INFO - 2026-12-13 15:15:41 --> Security Class Initialized
+DEBUG - 2026-12-13 15:15:41 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:15:41 --> CSRF cookie sent
+DEBUG - 2026-12-13 15:15:41 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:41 --> Input Class Initialized
+INFO - 2026-12-13 15:15:41 --> Language Class Initialized
+INFO - 2026-12-13 15:15:41 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:41 --> Loader Class Initialized
+INFO - 2026-12-13 15:15:41 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:41 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:41 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:15:41 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:41 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:15:41 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:15:41 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:15:41 --> Database Driver Class Initialized
+ERROR - 2026-12-13 15:15:41 --> 404 Page Not Found: photo-1618219944342-824e40a13285
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+DEBUG - 2026-12-13 15:15:41 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:41 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:41 --> Total execution time: 0.0607
+INFO - 2026-12-13 15:15:41 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:15:41 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:15:41 --> Controller Class Initialized
+INFO - 2026-12-13 15:15:41 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:15:41 --> Model "Visitor_model" initialized
+ERROR - 2026-12-13 15:15:41 --> 404 Page Not Found: photo-1615529182904-14819c35db37
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\pages/404.php
+INFO - 2026-12-13 15:15:41 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:15:41 --> Final output sent to browser
+DEBUG - 2026-12-13 15:15:41 --> Total execution time: 0.0459
+INFO - 2026-12-13 15:16:37 --> Config Class Initialized
+INFO - 2026-12-13 15:16:37 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:16:37 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:16:37 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:16:37 --> URI Class Initialized
+DEBUG - 2026-12-13 15:16:37 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:16:37 --> Router Class Initialized
+INFO - 2026-12-13 15:16:37 --> Output Class Initialized
+INFO - 2026-12-13 15:16:37 --> Security Class Initialized
+DEBUG - 2026-12-13 15:16:37 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:16:37 --> CSRF cookie sent
+INFO - 2026-12-13 15:16:37 --> Input Class Initialized
+INFO - 2026-12-13 15:16:37 --> Language Class Initialized
+INFO - 2026-12-13 15:16:37 --> Loader Class Initialized
+INFO - 2026-12-13 15:16:37 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:16:37 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:16:37 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:16:37 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:16:37 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:16:37 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:16:37 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:16:37 --> Controller Class Initialized
+INFO - 2026-12-13 15:16:37 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:16:37 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:16:37 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:16:37 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:16:37 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:16:37 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:16:37 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:16:37 --> Final output sent to browser
+DEBUG - 2026-12-13 15:16:37 --> Total execution time: 0.0932
+INFO - 2026-12-13 15:16:43 --> Config Class Initialized
+INFO - 2026-12-13 15:16:43 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:16:43 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:16:43 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:16:43 --> URI Class Initialized
+DEBUG - 2026-12-13 15:16:43 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:16:43 --> Router Class Initialized
+INFO - 2026-12-13 15:16:43 --> Output Class Initialized
+INFO - 2026-12-13 15:16:43 --> Security Class Initialized
+DEBUG - 2026-12-13 15:16:43 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:16:43 --> CSRF cookie sent
+INFO - 2026-12-13 15:16:43 --> Input Class Initialized
+INFO - 2026-12-13 15:16:43 --> Language Class Initialized
+INFO - 2026-12-13 15:16:43 --> Loader Class Initialized
+INFO - 2026-12-13 15:16:43 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:16:43 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:16:43 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:16:43 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:16:43 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:16:43 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:16:43 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:16:43 --> Controller Class Initialized
+INFO - 2026-12-13 15:16:43 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:16:43 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:16:43 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:16:43 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:16:43 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:16:43 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:16:43 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:16:43 --> Final output sent to browser
+DEBUG - 2026-12-13 15:16:43 --> Total execution time: 0.0857
+INFO - 2026-12-13 15:17:45 --> Config Class Initialized
+INFO - 2026-12-13 15:17:45 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:17:45 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:17:45 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:17:45 --> URI Class Initialized
+DEBUG - 2026-12-13 15:17:45 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:17:45 --> Router Class Initialized
+INFO - 2026-12-13 15:17:45 --> Output Class Initialized
+INFO - 2026-12-13 15:17:45 --> Security Class Initialized
+DEBUG - 2026-12-13 15:17:45 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:17:45 --> CSRF cookie sent
+INFO - 2026-12-13 15:17:45 --> Input Class Initialized
+INFO - 2026-12-13 15:17:45 --> Language Class Initialized
+INFO - 2026-12-13 15:17:45 --> Loader Class Initialized
+INFO - 2026-12-13 15:17:45 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:17:45 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:17:45 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:17:45 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:17:45 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:17:45 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:17:45 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:17:45 --> Controller Class Initialized
+INFO - 2026-12-13 15:17:45 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:17:45 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:17:45 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:17:45 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:17:45 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:17:45 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:17:45 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:17:45 --> Final output sent to browser
+DEBUG - 2026-12-13 15:17:45 --> Total execution time: 0.1045
+INFO - 2026-12-13 15:21:04 --> Config Class Initialized
+INFO - 2026-12-13 15:21:04 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:21:04 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:21:04 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:21:04 --> URI Class Initialized
+DEBUG - 2026-12-13 15:21:04 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:21:04 --> Router Class Initialized
+INFO - 2026-12-13 15:21:04 --> Output Class Initialized
+INFO - 2026-12-13 15:21:04 --> Security Class Initialized
+DEBUG - 2026-12-13 15:21:04 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:21:04 --> CSRF cookie sent
+INFO - 2026-12-13 15:21:04 --> Input Class Initialized
+INFO - 2026-12-13 15:21:04 --> Language Class Initialized
+INFO - 2026-12-13 15:21:04 --> Loader Class Initialized
+INFO - 2026-12-13 15:21:04 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:21:04 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:21:04 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:21:04 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:21:04 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:21:04 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:21:04 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:21:04 --> Controller Class Initialized
+INFO - 2026-12-13 15:21:04 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:21:04 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:21:04 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:21:04 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:21:04 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:21:04 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:21:04 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:21:04 --> Final output sent to browser
+DEBUG - 2026-12-13 15:21:04 --> Total execution time: 0.1354
+INFO - 2026-12-13 15:22:28 --> Config Class Initialized
+INFO - 2026-12-13 15:22:28 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:22:28 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:22:28 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:22:28 --> URI Class Initialized
+DEBUG - 2026-12-13 15:22:28 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:22:28 --> Router Class Initialized
+INFO - 2026-12-13 15:22:28 --> Output Class Initialized
+INFO - 2026-12-13 15:22:28 --> Security Class Initialized
+DEBUG - 2026-12-13 15:22:28 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:22:28 --> CSRF cookie sent
+INFO - 2026-12-13 15:22:28 --> Input Class Initialized
+INFO - 2026-12-13 15:22:28 --> Language Class Initialized
+INFO - 2026-12-13 15:22:28 --> Loader Class Initialized
+INFO - 2026-12-13 15:22:28 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:22:28 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:22:28 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:22:28 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:22:28 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:22:28 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:22:28 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:22:28 --> Controller Class Initialized
+INFO - 2026-12-13 15:22:28 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:22:28 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:22:28 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:22:28 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:22:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:22:28 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:22:28 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:22:28 --> Final output sent to browser
+DEBUG - 2026-12-13 15:22:28 --> Total execution time: 0.1051
+INFO - 2026-12-13 15:22:30 --> Config Class Initialized
+INFO - 2026-12-13 15:22:30 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:22:30 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:22:30 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:22:30 --> URI Class Initialized
+INFO - 2026-12-13 15:22:30 --> Router Class Initialized
+INFO - 2026-12-13 15:22:30 --> Output Class Initialized
+INFO - 2026-12-13 15:22:30 --> Security Class Initialized
+DEBUG - 2026-12-13 15:22:30 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:22:30 --> CSRF cookie sent
+INFO - 2026-12-13 15:22:30 --> Input Class Initialized
+INFO - 2026-12-13 15:22:30 --> Language Class Initialized
+INFO - 2026-12-13 15:22:30 --> Loader Class Initialized
+INFO - 2026-12-13 15:22:30 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:22:30 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:22:30 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:22:30 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:22:30 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:22:30 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:22:30 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:22:30 --> Controller Class Initialized
+INFO - 2026-12-13 15:22:30 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:22:30 --> Final output sent to browser
+DEBUG - 2026-12-13 15:22:30 --> Total execution time: 0.0494
+INFO - 2026-12-13 15:23:46 --> Config Class Initialized
+INFO - 2026-12-13 15:23:46 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:23:46 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:23:46 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:23:46 --> URI Class Initialized
+DEBUG - 2026-12-13 15:23:46 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:23:46 --> Router Class Initialized
+INFO - 2026-12-13 15:23:46 --> Output Class Initialized
+INFO - 2026-12-13 15:23:46 --> Security Class Initialized
+DEBUG - 2026-12-13 15:23:46 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:23:46 --> CSRF cookie sent
+INFO - 2026-12-13 15:23:46 --> Input Class Initialized
+INFO - 2026-12-13 15:23:46 --> Language Class Initialized
+INFO - 2026-12-13 15:23:46 --> Loader Class Initialized
+INFO - 2026-12-13 15:23:46 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:23:46 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:23:46 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:23:46 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:23:46 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:23:46 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:23:46 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:23:46 --> Controller Class Initialized
+INFO - 2026-12-13 15:23:46 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:23:46 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:23:46 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:23:46 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:23:46 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:23:46 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:23:46 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:23:46 --> Final output sent to browser
+DEBUG - 2026-12-13 15:23:46 --> Total execution time: 0.0981
+INFO - 2026-12-13 15:23:47 --> Config Class Initialized
+INFO - 2026-12-13 15:23:47 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:23:47 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:23:47 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:23:47 --> URI Class Initialized
+INFO - 2026-12-13 15:23:47 --> Router Class Initialized
+INFO - 2026-12-13 15:23:47 --> Output Class Initialized
+INFO - 2026-12-13 15:23:47 --> Security Class Initialized
+DEBUG - 2026-12-13 15:23:47 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:23:47 --> CSRF cookie sent
+INFO - 2026-12-13 15:23:47 --> Input Class Initialized
+INFO - 2026-12-13 15:23:47 --> Language Class Initialized
+INFO - 2026-12-13 15:23:47 --> Loader Class Initialized
+INFO - 2026-12-13 15:23:47 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:23:47 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:23:47 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:23:47 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:23:47 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:23:47 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:23:47 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:23:47 --> Controller Class Initialized
+INFO - 2026-12-13 15:23:47 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:23:47 --> Final output sent to browser
+DEBUG - 2026-12-13 15:23:47 --> Total execution time: 0.0802
+INFO - 2026-12-13 15:23:49 --> Config Class Initialized
+INFO - 2026-12-13 15:23:49 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:23:49 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:23:49 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:23:49 --> URI Class Initialized
+INFO - 2026-12-13 15:23:49 --> Router Class Initialized
+INFO - 2026-12-13 15:23:49 --> Output Class Initialized
+INFO - 2026-12-13 15:23:49 --> Security Class Initialized
+DEBUG - 2026-12-13 15:23:49 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:23:49 --> CSRF cookie sent
+INFO - 2026-12-13 15:23:49 --> Input Class Initialized
+INFO - 2026-12-13 15:23:49 --> Language Class Initialized
+INFO - 2026-12-13 15:23:49 --> Loader Class Initialized
+INFO - 2026-12-13 15:23:49 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:23:49 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:23:49 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:23:49 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:23:49 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:23:49 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:23:49 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:23:49 --> Controller Class Initialized
+INFO - 2026-12-13 15:23:49 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:23:49 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:23:49 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:23:49 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:23:49 --> File loaded: C:\laragon\www\toko-online\application\views\products/detail.php
+INFO - 2026-12-13 15:23:49 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:23:49 --> Final output sent to browser
+DEBUG - 2026-12-13 15:23:49 --> Total execution time: 0.1009
+INFO - 2026-12-13 15:23:50 --> Config Class Initialized
+INFO - 2026-12-13 15:23:50 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:23:50 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:23:50 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:23:50 --> URI Class Initialized
+INFO - 2026-12-13 15:23:50 --> Router Class Initialized
+INFO - 2026-12-13 15:23:50 --> Output Class Initialized
+INFO - 2026-12-13 15:23:50 --> Security Class Initialized
+DEBUG - 2026-12-13 15:23:50 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:23:50 --> CSRF cookie sent
+INFO - 2026-12-13 15:23:50 --> Input Class Initialized
+INFO - 2026-12-13 15:23:50 --> Language Class Initialized
+INFO - 2026-12-13 15:23:50 --> Loader Class Initialized
+INFO - 2026-12-13 15:23:50 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:23:50 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:23:50 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:23:50 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:23:50 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:23:50 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:23:50 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:23:50 --> Controller Class Initialized
+INFO - 2026-12-13 15:23:50 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:23:50 --> Final output sent to browser
+DEBUG - 2026-12-13 15:23:50 --> Total execution time: 0.0659
+INFO - 2026-12-13 15:24:32 --> Config Class Initialized
+INFO - 2026-12-13 15:24:32 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:24:32 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:24:32 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:24:32 --> URI Class Initialized
+DEBUG - 2026-12-13 15:24:32 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:24:32 --> Router Class Initialized
+INFO - 2026-12-13 15:24:32 --> Output Class Initialized
+INFO - 2026-12-13 15:24:32 --> Security Class Initialized
+DEBUG - 2026-12-13 15:24:32 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:24:32 --> CSRF cookie sent
+INFO - 2026-12-13 15:24:32 --> Input Class Initialized
+INFO - 2026-12-13 15:24:32 --> Language Class Initialized
+INFO - 2026-12-13 15:24:32 --> Loader Class Initialized
+INFO - 2026-12-13 15:24:32 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:24:32 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:24:32 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:24:32 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:24:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:24:32 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:24:32 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:24:32 --> Controller Class Initialized
+INFO - 2026-12-13 15:24:32 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:24:32 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:24:32 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:24:32 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:24:32 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:24:32 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:24:32 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:24:32 --> Final output sent to browser
+DEBUG - 2026-12-13 15:24:32 --> Total execution time: 0.1052
+INFO - 2026-12-13 15:25:15 --> Config Class Initialized
+INFO - 2026-12-13 15:25:15 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:25:15 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:25:15 --> URI Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:25:15 --> Router Class Initialized
+INFO - 2026-12-13 15:25:15 --> Output Class Initialized
+INFO - 2026-12-13 15:25:15 --> Security Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:25:15 --> CSRF cookie sent
+INFO - 2026-12-13 15:25:15 --> Input Class Initialized
+INFO - 2026-12-13 15:25:15 --> Language Class Initialized
+INFO - 2026-12-13 15:25:15 --> Loader Class Initialized
+INFO - 2026-12-13 15:25:15 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:25:15 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:25:15 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:25:15 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:25:15 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:25:15 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:25:15 --> Controller Class Initialized
+INFO - 2026-12-13 15:25:15 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:25:15 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:25:15 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:25:15 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:25:15 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:25:15 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:25:15 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:25:15 --> Final output sent to browser
+DEBUG - 2026-12-13 15:25:15 --> Total execution time: 0.0888
+INFO - 2026-12-13 15:25:15 --> Config Class Initialized
+INFO - 2026-12-13 15:25:15 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:25:15 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:25:15 --> URI Class Initialized
+INFO - 2026-12-13 15:25:15 --> Router Class Initialized
+INFO - 2026-12-13 15:25:15 --> Output Class Initialized
+INFO - 2026-12-13 15:25:15 --> Security Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:25:15 --> CSRF cookie sent
+INFO - 2026-12-13 15:25:15 --> Input Class Initialized
+INFO - 2026-12-13 15:25:15 --> Language Class Initialized
+INFO - 2026-12-13 15:25:15 --> Loader Class Initialized
+INFO - 2026-12-13 15:25:15 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:25:15 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:25:15 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:25:15 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:25:15 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:25:15 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:25:15 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:25:15 --> Controller Class Initialized
+INFO - 2026-12-13 15:25:15 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:25:15 --> Final output sent to browser
+DEBUG - 2026-12-13 15:25:15 --> Total execution time: 0.0581
+INFO - 2026-12-13 15:26:07 --> Config Class Initialized
+INFO - 2026-12-13 15:26:07 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:26:07 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:26:07 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:26:07 --> URI Class Initialized
+DEBUG - 2026-12-13 15:26:07 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:26:07 --> Router Class Initialized
+INFO - 2026-12-13 15:26:07 --> Output Class Initialized
+INFO - 2026-12-13 15:26:07 --> Security Class Initialized
+DEBUG - 2026-12-13 15:26:07 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:26:07 --> CSRF cookie sent
+INFO - 2026-12-13 15:26:07 --> Input Class Initialized
+INFO - 2026-12-13 15:26:07 --> Language Class Initialized
+INFO - 2026-12-13 15:26:07 --> Loader Class Initialized
+INFO - 2026-12-13 15:26:07 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:26:07 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:26:07 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:26:07 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:26:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:26:07 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:26:07 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:26:07 --> Controller Class Initialized
+INFO - 2026-12-13 15:26:07 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:26:07 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:26:07 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:26:07 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:26:07 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:26:07 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:26:07 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:26:07 --> Final output sent to browser
+DEBUG - 2026-12-13 15:26:07 --> Total execution time: 0.1036
+INFO - 2026-12-13 15:26:08 --> Config Class Initialized
+INFO - 2026-12-13 15:26:08 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:26:08 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:26:08 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:26:08 --> URI Class Initialized
+INFO - 2026-12-13 15:26:08 --> Router Class Initialized
+INFO - 2026-12-13 15:26:08 --> Output Class Initialized
+INFO - 2026-12-13 15:26:08 --> Security Class Initialized
+DEBUG - 2026-12-13 15:26:08 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:26:08 --> CSRF cookie sent
+INFO - 2026-12-13 15:26:08 --> Input Class Initialized
+INFO - 2026-12-13 15:26:08 --> Language Class Initialized
+INFO - 2026-12-13 15:26:08 --> Loader Class Initialized
+INFO - 2026-12-13 15:26:08 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:26:08 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:26:08 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:26:08 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:26:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:26:08 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:26:08 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:26:08 --> Controller Class Initialized
+INFO - 2026-12-13 15:26:08 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:26:08 --> Final output sent to browser
+DEBUG - 2026-12-13 15:26:08 --> Total execution time: 0.0641
+INFO - 2026-12-13 15:26:35 --> Config Class Initialized
+INFO - 2026-12-13 15:26:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:26:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:26:35 --> URI Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:26:35 --> Router Class Initialized
+INFO - 2026-12-13 15:26:35 --> Output Class Initialized
+INFO - 2026-12-13 15:26:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:26:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:26:35 --> Input Class Initialized
+INFO - 2026-12-13 15:26:35 --> Language Class Initialized
+INFO - 2026-12-13 15:26:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:26:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:26:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:26:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:26:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:26:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:26:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:26:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:26:35 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:26:35 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:26:35 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:26:35 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:26:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:26:35 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:26:35 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:26:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:26:35 --> Total execution time: 0.0956
+INFO - 2026-12-13 15:26:35 --> Config Class Initialized
+INFO - 2026-12-13 15:26:35 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:26:35 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:26:35 --> URI Class Initialized
+INFO - 2026-12-13 15:26:35 --> Router Class Initialized
+INFO - 2026-12-13 15:26:35 --> Output Class Initialized
+INFO - 2026-12-13 15:26:35 --> Security Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:26:35 --> CSRF cookie sent
+INFO - 2026-12-13 15:26:35 --> Input Class Initialized
+INFO - 2026-12-13 15:26:35 --> Language Class Initialized
+INFO - 2026-12-13 15:26:35 --> Loader Class Initialized
+INFO - 2026-12-13 15:26:35 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:26:35 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:26:35 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:26:35 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:26:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:26:35 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:26:35 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:26:35 --> Controller Class Initialized
+INFO - 2026-12-13 15:26:35 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:26:35 --> Final output sent to browser
+DEBUG - 2026-12-13 15:26:35 --> Total execution time: 0.0754
+INFO - 2026-12-13 15:27:19 --> Config Class Initialized
+INFO - 2026-12-13 15:27:19 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:27:19 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:27:19 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:27:19 --> URI Class Initialized
+DEBUG - 2026-12-13 15:27:19 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:27:19 --> Router Class Initialized
+INFO - 2026-12-13 15:27:19 --> Output Class Initialized
+INFO - 2026-12-13 15:27:19 --> Security Class Initialized
+DEBUG - 2026-12-13 15:27:19 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:27:19 --> CSRF cookie sent
+INFO - 2026-12-13 15:27:19 --> Input Class Initialized
+INFO - 2026-12-13 15:27:19 --> Language Class Initialized
+INFO - 2026-12-13 15:27:19 --> Loader Class Initialized
+INFO - 2026-12-13 15:27:19 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:27:19 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:27:19 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:27:19 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:27:19 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:27:19 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:27:19 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:27:19 --> Controller Class Initialized
+INFO - 2026-12-13 15:27:19 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:27:19 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:27:19 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:27:19 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:27:19 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:27:19 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:27:19 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:27:19 --> Final output sent to browser
+DEBUG - 2026-12-13 15:27:19 --> Total execution time: 0.0772
+INFO - 2026-12-13 15:27:21 --> Config Class Initialized
+INFO - 2026-12-13 15:27:21 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:27:21 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:27:21 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:27:21 --> URI Class Initialized
+INFO - 2026-12-13 15:27:21 --> Router Class Initialized
+INFO - 2026-12-13 15:27:21 --> Output Class Initialized
+INFO - 2026-12-13 15:27:21 --> Security Class Initialized
+DEBUG - 2026-12-13 15:27:21 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:27:21 --> CSRF cookie sent
+INFO - 2026-12-13 15:27:21 --> Input Class Initialized
+INFO - 2026-12-13 15:27:21 --> Language Class Initialized
+INFO - 2026-12-13 15:27:21 --> Loader Class Initialized
+INFO - 2026-12-13 15:27:21 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:27:21 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:27:21 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:27:21 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:27:21 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:27:21 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:27:21 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:27:21 --> Controller Class Initialized
+INFO - 2026-12-13 15:27:21 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:27:21 --> Final output sent to browser
+DEBUG - 2026-12-13 15:27:21 --> Total execution time: 0.0628
+INFO - 2026-12-13 15:28:10 --> Config Class Initialized
+INFO - 2026-12-13 15:28:10 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:10 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:10 --> URI Class Initialized
+INFO - 2026-12-13 15:28:10 --> Router Class Initialized
+INFO - 2026-12-13 15:28:10 --> Output Class Initialized
+INFO - 2026-12-13 15:28:10 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:10 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:10 --> Input Class Initialized
+INFO - 2026-12-13 15:28:10 --> Language Class Initialized
+INFO - 2026-12-13 15:28:10 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:10 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:10 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:10 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:10 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:10 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:10 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:10 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:10 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:10 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:10 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:10 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:10 --> File loaded: C:\laragon\www\toko-online\application\views\products/detail.php
+INFO - 2026-12-13 15:28:10 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:10 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:10 --> Total execution time: 0.0820
+INFO - 2026-12-13 15:28:10 --> Config Class Initialized
+INFO - 2026-12-13 15:28:10 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:10 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:10 --> URI Class Initialized
+INFO - 2026-12-13 15:28:10 --> Router Class Initialized
+INFO - 2026-12-13 15:28:10 --> Output Class Initialized
+INFO - 2026-12-13 15:28:10 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:10 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:10 --> Input Class Initialized
+INFO - 2026-12-13 15:28:10 --> Language Class Initialized
+INFO - 2026-12-13 15:28:10 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:10 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:10 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:10 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:10 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:10 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:10 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:10 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:10 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:10 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:10 --> Total execution time: 0.0444
+INFO - 2026-12-13 15:28:27 --> Config Class Initialized
+INFO - 2026-12-13 15:28:27 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:27 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:27 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:27 --> URI Class Initialized
+DEBUG - 2026-12-13 15:28:27 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:28:27 --> Router Class Initialized
+INFO - 2026-12-13 15:28:27 --> Output Class Initialized
+INFO - 2026-12-13 15:28:27 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:27 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:27 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:27 --> Input Class Initialized
+INFO - 2026-12-13 15:28:27 --> Language Class Initialized
+INFO - 2026-12-13 15:28:27 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:27 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:27 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:27 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:27 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:27 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:27 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:27 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:27 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:27 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:27 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:27 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:27 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:28:27 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:27 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:28:27 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:27 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:27 --> Total execution time: 0.1021
+INFO - 2026-12-13 15:28:40 --> Config Class Initialized
+INFO - 2026-12-13 15:28:40 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:40 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:40 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:40 --> URI Class Initialized
+DEBUG - 2026-12-13 15:28:40 --> No URI present. Default controller set.
+INFO - 2026-12-13 15:28:40 --> Router Class Initialized
+INFO - 2026-12-13 15:28:40 --> Output Class Initialized
+INFO - 2026-12-13 15:28:40 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:40 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:40 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:40 --> Input Class Initialized
+INFO - 2026-12-13 15:28:40 --> Language Class Initialized
+INFO - 2026-12-13 15:28:40 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:40 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:40 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:40 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:40 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:40 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:40 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:40 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:40 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:40 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:40 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:40 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:40 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:28:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:40 --> File loaded: C:\laragon\www\toko-online\application\views\welcome_message.php
+INFO - 2026-12-13 15:28:40 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:40 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:40 --> Total execution time: 0.0869
+INFO - 2026-12-13 15:28:41 --> Config Class Initialized
+INFO - 2026-12-13 15:28:41 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:41 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:41 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:41 --> URI Class Initialized
+INFO - 2026-12-13 15:28:41 --> Router Class Initialized
+INFO - 2026-12-13 15:28:41 --> Output Class Initialized
+INFO - 2026-12-13 15:28:41 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:41 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:41 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:41 --> Input Class Initialized
+INFO - 2026-12-13 15:28:41 --> Language Class Initialized
+INFO - 2026-12-13 15:28:41 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:41 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:41 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:41 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:41 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:41 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:41 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:41 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:41 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:41 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:41 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:41 --> Total execution time: 0.0483
+INFO - 2026-12-13 15:28:43 --> Config Class Initialized
+INFO - 2026-12-13 15:28:43 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:43 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:43 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:43 --> URI Class Initialized
+INFO - 2026-12-13 15:28:43 --> Router Class Initialized
+INFO - 2026-12-13 15:28:43 --> Output Class Initialized
+INFO - 2026-12-13 15:28:43 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:43 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:43 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:43 --> Input Class Initialized
+INFO - 2026-12-13 15:28:43 --> Language Class Initialized
+INFO - 2026-12-13 15:28:43 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:43 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:43 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:43 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:43 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:43 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:43 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:43 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:43 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:43 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:43 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:43 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:43 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:28:43 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:43 --> File loaded: C:\laragon\www\toko-online\application\views\products/index.php
+INFO - 2026-12-13 15:28:43 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:43 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:43 --> Total execution time: 0.0722
+INFO - 2026-12-13 15:28:44 --> Config Class Initialized
+INFO - 2026-12-13 15:28:44 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:44 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:44 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:44 --> URI Class Initialized
+INFO - 2026-12-13 15:28:44 --> Router Class Initialized
+INFO - 2026-12-13 15:28:44 --> Output Class Initialized
+INFO - 2026-12-13 15:28:44 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:44 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:44 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:44 --> Input Class Initialized
+INFO - 2026-12-13 15:28:44 --> Language Class Initialized
+INFO - 2026-12-13 15:28:44 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:44 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:44 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:44 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:44 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:44 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:44 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:44 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:44 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:44 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:44 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:44 --> Total execution time: 0.0402
+INFO - 2026-12-13 15:28:47 --> Config Class Initialized
+INFO - 2026-12-13 15:28:47 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:47 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:47 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:47 --> URI Class Initialized
+INFO - 2026-12-13 15:28:47 --> Router Class Initialized
+INFO - 2026-12-13 15:28:47 --> Output Class Initialized
+INFO - 2026-12-13 15:28:47 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:47 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:47 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:47 --> Input Class Initialized
+INFO - 2026-12-13 15:28:47 --> Language Class Initialized
+INFO - 2026-12-13 15:28:47 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:47 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:47 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:47 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:47 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:47 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:47 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:47 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:47 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:47 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:47 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:47 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:47 --> File loaded: C:\laragon\www\toko-online\application\views\products/detail.php
+INFO - 2026-12-13 15:28:47 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:47 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:47 --> Total execution time: 0.0878
+INFO - 2026-12-13 15:28:48 --> Config Class Initialized
+INFO - 2026-12-13 15:28:48 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:48 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:48 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:48 --> URI Class Initialized
+INFO - 2026-12-13 15:28:48 --> Router Class Initialized
+INFO - 2026-12-13 15:28:48 --> Output Class Initialized
+INFO - 2026-12-13 15:28:48 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:48 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:48 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:48 --> Input Class Initialized
+INFO - 2026-12-13 15:28:48 --> Language Class Initialized
+INFO - 2026-12-13 15:28:48 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:48 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:48 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:48 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:48 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:48 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:48 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:48 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:48 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:48 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:48 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:48 --> Total execution time: 0.0506
+INFO - 2026-12-13 15:28:54 --> Config Class Initialized
+INFO - 2026-12-13 15:28:54 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:28:54 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:28:54 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:28:54 --> URI Class Initialized
+INFO - 2026-12-13 15:28:54 --> Router Class Initialized
+INFO - 2026-12-13 15:28:54 --> Output Class Initialized
+INFO - 2026-12-13 15:28:54 --> Security Class Initialized
+DEBUG - 2026-12-13 15:28:54 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:28:54 --> CSRF cookie sent
+INFO - 2026-12-13 15:28:54 --> Input Class Initialized
+INFO - 2026-12-13 15:28:54 --> Language Class Initialized
+INFO - 2026-12-13 15:28:54 --> Loader Class Initialized
+INFO - 2026-12-13 15:28:54 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:28:54 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:28:54 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:28:54 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:28:54 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:28:54 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:28:54 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:28:54 --> Controller Class Initialized
+INFO - 2026-12-13 15:28:54 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:28:54 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:28:54 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:28:54 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:28:54 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:28:54 --> File loaded: C:\laragon\www\toko-online\application\views\products/index.php
+INFO - 2026-12-13 15:28:54 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:28:54 --> Final output sent to browser
+DEBUG - 2026-12-13 15:28:54 --> Total execution time: 0.0952
+INFO - 2026-12-13 15:30:09 --> Config Class Initialized
+INFO - 2026-12-13 15:30:09 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:30:09 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:30:09 --> URI Class Initialized
+INFO - 2026-12-13 15:30:09 --> Router Class Initialized
+INFO - 2026-12-13 15:30:09 --> Output Class Initialized
+INFO - 2026-12-13 15:30:09 --> Security Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:30:09 --> CSRF cookie sent
+INFO - 2026-12-13 15:30:09 --> Input Class Initialized
+INFO - 2026-12-13 15:30:09 --> Language Class Initialized
+INFO - 2026-12-13 15:30:09 --> Loader Class Initialized
+INFO - 2026-12-13 15:30:09 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:30:09 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:30:09 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:30:09 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:30:09 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:30:09 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:30:09 --> Controller Class Initialized
+INFO - 2026-12-13 15:30:09 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:30:09 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:30:09 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:30:09 --> Model "Category_model" initialized
+INFO - 2026-12-13 15:30:09 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:30:09 --> File loaded: C:\laragon\www\toko-online\application\views\products/index.php
+INFO - 2026-12-13 15:30:09 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:30:09 --> Final output sent to browser
+DEBUG - 2026-12-13 15:30:09 --> Total execution time: 0.0764
+INFO - 2026-12-13 15:30:09 --> Config Class Initialized
+INFO - 2026-12-13 15:30:09 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:30:09 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:30:09 --> URI Class Initialized
+INFO - 2026-12-13 15:30:09 --> Router Class Initialized
+INFO - 2026-12-13 15:30:09 --> Output Class Initialized
+INFO - 2026-12-13 15:30:09 --> Security Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:30:09 --> CSRF cookie sent
+INFO - 2026-12-13 15:30:09 --> Input Class Initialized
+INFO - 2026-12-13 15:30:09 --> Language Class Initialized
+INFO - 2026-12-13 15:30:09 --> Loader Class Initialized
+INFO - 2026-12-13 15:30:09 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:30:09 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:30:09 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:30:09 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:30:09 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:30:09 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:30:09 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:30:09 --> Controller Class Initialized
+INFO - 2026-12-13 15:30:09 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:30:09 --> Final output sent to browser
+DEBUG - 2026-12-13 15:30:09 --> Total execution time: 0.0661
+INFO - 2026-12-13 15:30:13 --> Config Class Initialized
+INFO - 2026-12-13 15:30:13 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:30:13 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:30:13 --> URI Class Initialized
+INFO - 2026-12-13 15:30:13 --> Router Class Initialized
+INFO - 2026-12-13 15:30:13 --> Output Class Initialized
+INFO - 2026-12-13 15:30:13 --> Security Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:30:13 --> CSRF cookie sent
+INFO - 2026-12-13 15:30:13 --> Input Class Initialized
+INFO - 2026-12-13 15:30:13 --> Language Class Initialized
+INFO - 2026-12-13 15:30:13 --> Loader Class Initialized
+INFO - 2026-12-13 15:30:13 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:30:13 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:30:13 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:30:13 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:30:13 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:30:13 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:30:13 --> Controller Class Initialized
+INFO - 2026-12-13 15:30:13 --> Model "Store_model" initialized
+INFO - 2026-12-13 15:30:13 --> Model "Visitor_model" initialized
+INFO - 2026-12-13 15:30:13 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:30:13 --> File loaded: C:\laragon\www\toko-online\application\views\templates/header.php
+INFO - 2026-12-13 15:30:13 --> File loaded: C:\laragon\www\toko-online\application\views\products/detail.php
+INFO - 2026-12-13 15:30:13 --> File loaded: C:\laragon\www\toko-online\application\views\templates/footer.php
+INFO - 2026-12-13 15:30:13 --> Final output sent to browser
+DEBUG - 2026-12-13 15:30:13 --> Total execution time: 0.0811
+INFO - 2026-12-13 15:30:13 --> Config Class Initialized
+INFO - 2026-12-13 15:30:13 --> Hooks Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> UTF-8 Support Enabled
+INFO - 2026-12-13 15:30:13 --> Utf8 Class Initialized
+INFO - 2026-12-13 15:30:13 --> URI Class Initialized
+INFO - 2026-12-13 15:30:13 --> Router Class Initialized
+INFO - 2026-12-13 15:30:13 --> Output Class Initialized
+INFO - 2026-12-13 15:30:13 --> Security Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> Global POST, GET and COOKIE data sanitized
+INFO - 2026-12-13 15:30:13 --> CSRF cookie sent
+INFO - 2026-12-13 15:30:13 --> Input Class Initialized
+INFO - 2026-12-13 15:30:13 --> Language Class Initialized
+INFO - 2026-12-13 15:30:13 --> Loader Class Initialized
+INFO - 2026-12-13 15:30:13 --> Helper loaded: url_helper
+INFO - 2026-12-13 15:30:13 --> Helper loaded: form_helper
+INFO - 2026-12-13 15:30:13 --> Helper loaded: app_helper
+INFO - 2026-12-13 15:30:13 --> Database Driver Class Initialized
+DEBUG - 2026-12-13 15:30:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+INFO - 2026-12-13 15:30:13 --> Session: Class initialized using 'files' driver.
+INFO - 2026-12-13 15:30:13 --> Form Validation Class Initialized
+INFO - 2026-12-13 15:30:13 --> Controller Class Initialized
+INFO - 2026-12-13 15:30:13 --> Model "Product_model" initialized
+INFO - 2026-12-13 15:30:13 --> Final output sent to browser
+DEBUG - 2026-12-13 15:30:13 --> Total execution time: 0.0576
